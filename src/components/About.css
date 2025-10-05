@@ -1,0 +1,24 @@
+/* About Section */
+.about-section {
+  background-color: #fff8f0;
+  padding: 80px 20px;
+  text-align: center;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+}
+
+.about-section h3 {
+  font-size: 2.2rem;
+  color: #e67e22;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.about-section p {
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  color: #555;
+}

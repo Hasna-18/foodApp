@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora&family=Montserrat+Alternates:wght@100;400;700&display=swap');
+
+.App-header {
+  height: 100vh;
+  background: url('https://i.pinimg.com/1200x/9a/f6/00/9af600235bb414fb4ea1a8ec8b9ae8b5.jpg') center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.App-header::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.4); /* dark overlay to make text readable */
+  z-index: 1;
+}
+
+h1, p {
+  position: relative;
+  z-index: 2; /* above overlay */
+}
+
+body {
+  font-family: 'Lora', serif;
+}
+
+h1, h2 {
+  font-family: 'Montserrat Alternates', sans-serif;
+}
+
+.btn-warning {
+  background-color: #ffb400;
+  border: none;
+}
+
+.card-title {
+  font-weight: 600;
+}
